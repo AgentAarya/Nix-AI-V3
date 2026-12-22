@@ -18,6 +18,9 @@ Open Memory vault to add records or import a reviewed ChatGPT conversations.json
 
 ## Deployment
 
-Publish this folder as a static website using GitHub Pages. It contains index.html, CSS, JavaScript ES modules, locally vendored UI libraries and .nojekyll. No build command, environment variables, Node.js server or API keys in the repo. If using a separate Pages repository, place these files at its root, then Settings → Pages → Deploy from a branch → main → / (root) → Save. Private repositories require an eligible GitHub plan for Pages; public Pages sites expose the source code regardless of the lock screen. Never include private memory, backups, passwords, or API keys in the published files.
+Publish this folder as a static website using GitHub Pages. It contains index.html, CSS, JavaScript ES modules, locally vendored UI libraries and .nojekyll. No build command, environment variables, Node.js server or API keys in the repo. If using a separate Pages repository, place these files at its root, then Settings → Pages → Deploy from a branch → gh-pages → / (root) → Save. Private repositories require an eligible GitHub plan for Pages; public Pages sites expose the source code regardless of the lock screen. Never include private memory, backups, passwords, or API keys in the published files.
 
 For local testing, run `python -m http.server 8765 --directory pages` from the parent repository and visit http://localhost:8765. The JavaScript Web Crypto APIs require a secure context (HTTPS or localhost).
+
+
+Deployment source: `gh-pages` root. Website: https://agentaarya.github.io/Nix-AI-V3/.
